@@ -26,13 +26,13 @@ A stable tool for PUBG with aimbot,  ESP, WH, Macros and customizable visuals
 ## ⚙️ **Detailed Features**
 
 ### **🎯 Aimbot**
-- **Humanized Smooth Aim** – Natural, undetectable movement
-- **Visibility Check** – Only targets you can see
-- **Recoil Control** – Compensates weapon kick patterns
-- **Aimlock** – Locks onto target until manually released
-- **Predict** – Compensates for target movement
-- **Save Target** – Quickly re-target last enemy
-- **Macros** – Customizable keybinds for instant actions
+- **Humanized Smooth Aim** – Natural, undetectable movement.
+- **Visibility Check** – Only targets you can see.
+- **Recoil Control** – Compensates weapon kick patterns.
+- **Aimlock** – Locks onto target until manually released.
+- **Predict** – Compensates for target movement.
+- **Save Target** – Quickly re-target last enemy.
+- **Macros** – Customizable keybinds for instant actions.
 
 ### **👁️ Wallhack & ESP**
 - **Wallhack** – See through walls with adjustable transparency
