@@ -35,17 +35,17 @@ A stable tool for PUBG with aimbot,  ESP, WH, Macros and customizable visuals
 - **Macros** – Customizable keybinds for instant actions.
 
 ### **👁️ Wallhack & ESP**
-- **Wallhack** – See through walls with adjustable transparency
+- **Wallhack** – See through walls with adjustable transparency.
 - **Player ESP**:
-  - **Boxes** – Bounding boxes
-  - **Lines** – Aim lines to players
-  - **Skeleton** – Detailed bone tracking
-  - **Health** – Current HP indicators
-  - **Groggy** – Knocked state detection
-  - **Nickname** – Player names
-  - **Distance** – Distance to target
-  - **Out Screen** – ESP for off-screen players
-- **Loot ESP** – Track weapons, armor, and items
+  - **Boxes** – Bounding boxes.
+  - **Lines** – Aim lines to players.
+  - **Skeleton** – Detailed bone tracking.
+  - **Health** – Current HP indicators.
+  - **Groggy** – Knocked state detection.
+  - **Nickname** – Player names.
+  - **Distance** – Distance to target.
+  - **Out Screen** – ESP for off-screen players.
+- **Loot ESP** – Track weapons, armor, and items.
 
 ### **🗺️ Radar**
 - Fully customizable position and size
